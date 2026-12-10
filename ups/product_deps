@@ -247,7 +247,7 @@ fcldir	product_dir	job
 #
 ####################################
 product		version		qual	flags		<table_format=2>
-larsim		v11_01_00	-
+larsim		v11_01_01	-
 cetmodules	v3_27_04	-	only_for_build
 end_product_list
 ####################################
